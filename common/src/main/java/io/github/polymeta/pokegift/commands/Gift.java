@@ -81,7 +81,7 @@ public class Gift {
             player.sendSystemMessage(Pokegift.config.messages.cooldownFeedback(player.registryAccess()));
             return Command.SINGLE_SUCCESS;
         }
-        if(isPokemonForbidden(slot) && !canBypass) {
+        if(isPokemonForbidden(slot)) {
             player.sendSystemMessage(Pokegift.config.messages.pokemonNotAllowed(player.registryAccess()));
             return Command.SINGLE_SUCCESS;
         }
